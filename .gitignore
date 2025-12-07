@@ -1,2 +1,3 @@
 *node_modules
-./ts-katas/node_modules
+ts-katas/node_modules
+ts-katas/node_modules_mv
